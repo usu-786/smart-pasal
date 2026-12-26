@@ -1,0 +1,303 @@
+openapi: 3.1.0
+info:
+  title: SmartPasal API
+  version: "1.0.0"
+  description: |
+    Read and write SmartPasal shop data (products, shop profile, sales summary) with an API key.
+    Create a key in the SmartPasal admin console under "API keys", then send it as
+    `Authorization: Bearer sp_...`. Keys are either read-only or read-write.
+servers:
+  - url: __SMARTPASAL_SERVER__
+security:
+  - bearerAuth: []
+paths:
+  /api/v1/me:
+    get:
+      operationId: getMe
+      summary: Show which shop this key belongs to and the key scope
+      responses:
+        "200":
+          description: Key info
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  user:
+                    type: object
+                    properties:
+                      name: { type: string }
+                      shop: { type: string }
+                      category: { type: string }
+                      address: { type: string }
+                      email: { type: string }
+                  scope: { type: string, enum: [read, write] }
+                  keyName: { type: string }
+  /api/v1/system:
+    get:
+      operationId: getSystemStatus
+      summary: Server health, record counts and recent errors (for bug diagnosis)
+      responses:
+        "200":
+          description: Diagnostics
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  app:
+                    type: object
+                    properties:
+                      name: { type: string }
+                      node: { type: string }
+                      uptimeSeconds: { type: integer }
+                      store: { type: string }
+                      revision: { type: integer }
+                  memoryMb: { type: integer }
+                  shop:
+                    type: object
+                    properties:
+                      name: { type: string }
+                      products: { type: integer }
+                      sales: { type: integer }
+                      customers: { type: integer }
+                  recentErrors:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        time: { type: string }
+                        method: { type: string }
+                        path: { type: string }
+                        message: { type: string }
+  /api/v1/shop:
+    get:
+      operationId: getShop
+      summary: Shop profile, data revision and record counts
+      responses:
+        "200":
+          description: Shop summary
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  shop:
+                    type: object
+                    properties:
+                      name: { type: string }
+                      category: { type: string }
+                      address: { type: string }
+                      owner: { type: string }
+                  revision: { type: integer }
+                  counts:
+                    type: object
+                    properties:
+                      products: { type: integer }
+                      sales: { type: integer }
+                      customers: { type: integer }
+                      suppliers: { type: integer }
+    patch:
+      operationId: updateShop
+      summary: Update the shop profile (name, category or address)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name: { type: string, description: Shop name }
+                category: { type: string, description: e.g. Grocery, Pharmacy }
+                address: { type: string }
+      responses:
+        "200":
+          description: Updated shop profile
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/products:
+    get:
+      operationId: listProducts
+      summary: List products in the shop inventory
+      parameters:
+        - name: q
+          in: query
+          required: false
+          schema: { type: string }
+          description: Search text in name, SKU, barcode or category
+        - name: limit
+          in: query
+          required: false
+          schema: { type: integer, minimum: 1, maximum: 500, default: 100 }
+      responses:
+        "200":
+          description: Product list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  count: { type: integer }
+                  products:
+                    type: array
+                    items: { $ref: "#/components/schemas/Product" }
+    post:
+      operationId: createProduct
+      summary: Add a product to the inventory
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ProductInput" }
+      responses:
+        "201":
+          description: Created product
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  product: { $ref: "#/components/schemas/Product" }
+                  revision: { type: integer }
+  /api/v1/products/{id}:
+    get:
+      operationId: getProduct
+      summary: Get one product by id
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Product
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  product: { $ref: "#/components/schemas/Product" }
+                  revision: { type: integer }
+        "404":
+          description: Product not found
+    patch:
+      operationId: updateProduct
+      summary: Update fields of a product
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/ProductInput" }
+      responses:
+        "200":
+          description: Updated product
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  product: { $ref: "#/components/schemas/Product" }
+                  revision: { type: integer }
+        "404":
+          description: Product not found
+    delete:
+      operationId: deleteProduct
+      summary: Delete a product
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Deleted product id
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  deleted: { type: string }
+                  name: { type: string }
+                  revision: { type: integer }
+        "404":
+          description: Product not found
+  /api/v1/sales:
+    get:
+      operationId: listSales
+      summary: Sales totals (all time and today) and recent sales
+      parameters:
+        - name: limit
+          in: query
+          required: false
+          schema: { type: integer, minimum: 1, maximum: 100, default: 20 }
+      responses:
+        "200":
+          description: Sales summary
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  count: { type: integer }
+                  totalSales: { type: number }
+                  today:
+                    type: object
+                    properties:
+                      date: { type: string }
+                      count: { type: integer }
+                      total: { type: number }
+                  recent:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id: { type: string }
+                        invoiceNo: { type: string }
+                        date: { type: string }
+                        total: { type: number }
+                        paid: { type: number }
+                        method: { type: string }
+                        lines: { type: integer }
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      description: API key created in the SmartPasal admin console. Format sp_...
+  schemas:
+    Product:
+      type: object
+      properties:
+        id: { type: string, readOnly: true }
+        name: { type: string }
+        sku: { type: string }
+        barcode: { type: string }
+        category: { type: string }
+        buy: { type: number, description: Buying price (NPR) }
+        sell: { type: number, description: Selling price (NPR) }
+        qty: { type: number, description: Stock quantity }
+        minAlert: { type: number, description: Low-stock alert level }
+        supplier: { type: string }
+        desc: { type: string }
+        image: { type: string, description: Image URL or data URI }
+    ProductInput:
+      type: object
+      properties:
+        name: { type: string }
+        sku: { type: string }
+        barcode: { type: string }
+        category: { type: string }
+        buy: { type: number }
+        sell: { type: number }
+        qty: { type: number }
+        minAlert: { type: number }
+        supplier: { type: string }
+        desc: { type: string }
+        image: { type: string }

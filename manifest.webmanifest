@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "SajiloBiz — Universal Business Management",
+  "short_name": "SajiloBiz",
+  "description": "Run your whole business from one simple app — sales, stock, staff, credit and reports, even offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F7F9",
+  "theme_color": "#FF6A00",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    { "src": "assets/icons/sajilobiz-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/sajilobiz-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/sajilobiz-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

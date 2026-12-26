@@ -1,0 +1,6 @@
+{
+  "name": "SajiloBiz",
+  "description": "Bilingual universal business management platform for Nepal — sales, POS billing, inventory, udhar credit ledger, staff, expenses, reports, 16 industry presets, and voice assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

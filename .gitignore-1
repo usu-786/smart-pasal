@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.claude/
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.zip
+*.bak
+.oauth-clients.json

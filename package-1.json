@@ -1,0 +1,16 @@
+{
+  "name": "smartpasal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SajiloBiz — shop management app for Nepali shops",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node test/smoke.mjs",
+    "static": "node serve.mjs"
+  }
+}

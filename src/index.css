@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand: #9B2930;
+  --color-brand-hover: #7F1F25;
+  --color-cream: #F3E6CC;
+  --color-parchment: #FAF3E3;
+  --color-ivory: #FFFBF0;
+  --color-espresso: #53352D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #F3E6CC;
+    color: #241914;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .dark body,
+  html.dark body {
+    background-color: #1A1310;
+    color: #F5EBE0;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Prevent iOS Safari zoom on narrow phone inputs while keeping desktop crisp */
+  @media (max-width: 639px) {
+    input:not([type="checkbox"]):not([type="radio"]),
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-receipt,
+  #printable-receipt * {
+    visibility: visible;
+  }
+  #printable-receipt {
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    color: #000000;
+    padding: 24px;
+    box-shadow: none;
+    border: none;
+  }
+}

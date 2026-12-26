@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="canonical" href="https://smartpasal.com.np/">
+  <link rel="alternate" hreflang="en" href="https://smartpasal.com.np/">
+  <link rel="alternate" hreflang="ne" href="https://smartpasal.com.np/?lang=ne">
+  <link rel="alternate" hreflang="x-default" href="https://smartpasal.com.np/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="description" content="SajiloBiz is one simple platform to run any business. Track sales, stock, staff, credit and reports from your phone, tablet or computer. Works offline.">
+  <meta name="keywords" content="business management, inventory management, sales, billing, credit, small business, restaurant, school, clinic, SajiloBiz">
+  <meta name="theme-color" content="#FF6A00">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="SajiloBiz">
+  <script>
+    (function () {
+      var theme = 'light';
+      try {
+        var saved = JSON.parse(localStorage.getItem('nss_theme') || '"light"');
+        if (saved === 'dark') theme = 'dark';
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <title id="pageTitle">SajiloBiz — Universal Business Management</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SajiloBiz">
+  <meta property="og:title" content="SajiloBiz — Universal Business Management">
+  <meta property="og:description" content="Sales, stock, staff, credit and reports in one simple app — for every business.">
+  <meta property="og:image" content="https://smartpasal.com.np/assets/brand/sajilobiz-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://smartpasal.com.np/">
+  <meta property="og:locale" content="en_NP">
+  <meta property="og:locale:alternate" content="ne_NP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SajiloBiz — Universal Business Management">
+  <meta name="twitter:description" content="Sales, stock, staff, credit and reports in one simple app for every business.">
+  <meta name="twitter:image" content="https://smartpasal.com.np/assets/brand/sajilobiz-og.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/sajilobiz-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/sajilobiz-64.png">
+  <link rel="apple-touch-icon" href="assets/icons/sajilobiz-180.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"SajiloBiz","url":"https://smartpasal.com.np/","logo":"https://smartpasal.com.np/assets/icons/sajilobiz-512.png","image":"https://smartpasal.com.np/assets/brand/sajilobiz-og.png","address":{"@type":"PostalAddress","streetAddress":"Chabahil","addressLocality":"Kathmandu","addressCountry":"NP"},"email":"Yousufsheikh236@gmail.com","contactPoint":{"@type":"ContactPoint","telephone":"+977-9714072977","contactType":"customer service","availableLanguage":["en","ne"]}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"SajiloBiz","applicationCategory":"BusinessApplication","operatingSystem":"Android, Web","browserRequirements":"Web browser","description":"Universal business management app for sales, inventory, staff, credit and reports. Works offline.","url":"https://smartpasal.com.np/","image":"https://smartpasal.com.np/assets/brand/sajilobiz-og.png","screenshot":"https://smartpasal.com.np/assets/brand/sajilobiz-og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"NPR"},"inLanguage":["en","ne"],"isAccessibleForFree":true}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  <link rel="stylesheet" href="style.css?v=20261218c">
+  <link rel="stylesheet" href="landing.css?v=20261218c">
+  <link rel="stylesheet" href="auth.css?v=20261218c">
+  <link rel="stylesheet" href="admin.css?v=20261218c">
+</head>
+<body>
+
+<!-- ============ PUBLIC LANDING PAGE ============ -->
+<div id="landing" class="page active lp">
+
+  <div class="lp-topbar">
+    <div class="lp-topbar-in">
+      <p><span data-i18n="lp_topbar">Free for Nepali shops. No credit card needed.</span> <a href="#" data-action="show-signup"><span data-i18n="lp_topbar_link">Startup Program</span> <i class="fa-solid fa-arrow-right"></i></a></p>
+      <div class="lp-topbar-right">
+        <a href="tel:+9779714072977"><i class="fa-solid fa-phone"></i> <span>+977 9714072977</span></a>
+        <a href="https://wa.me/9779714072977" target="_blank" rel="noopener" class="lp-wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar lp-header" id="navbar">
+    <a class="nav-brand" href="#home" aria-label="SajiloBiz home">
+      <div class="logo"><img src="assets/brand/sajilobiz-icon.png" alt="SajiloBiz logo"></div>
+      <span class="brand-name">Sajilo<span class="brand-accent">Biz</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <details class="lp-drop">
+        <summary><span data-i18n="nav_product">Products</span> <i class="fa-solid fa-chevron-down"></i></summary>
+        <div class="lp-drop-menu">
+          <a href="#features"><i class="fa-solid fa-boxes-stacked"></i> <span data-i18n="feat_inv_t">Inventory</span></a>
+          <a href="#features"><i class="fa-solid fa-cash-register"></i> <span data-i18n="feat_sales_t">Sales &amp; billing</span></a>
+          <a href="#features"><i class="fa-solid fa-hand-holding-dollar"></i> <span data-i18n="feat_credit_t">Udhar ledger</span></a>
+          <a href="#features"><i class="fa-solid fa-chart-line"></i> <span data-i18n="feat_rpt_t">Reports</span></a>
+        </div>
+      </details>
+      <a href="#features" data-i18n="nav_features">Features</a>
+      <a href="#how" data-i18n="nav_how">How it works</a>
+      <a href="#shops" data-i18n="nav_shops">For shops</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+      <button class="lp-mobile-link" data-action="show-login" data-i18n="btn_login">Login</button>
+      <button class="lp-mobile-cta" data-action="show-signup" data-i18n="lp_cta_free">Sign up free</button>
+      <button class="lp-mobile-link" data-install-app><span data-i18n="lp_download_app">Download app</span></button>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn theme-btn lp-icon" data-theme-toggle aria-label="Switch light / dark theme" title="Switch light / dark theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+      <div class="lang-switch lp-lang" data-lang-switch>
+        <button data-lang="en" class="lang-btn">EN</button>
+        <button data-lang="ne" class="lang-btn">ने</button>
+      </div>
+      <button class="lp-login" data-action="show-login" data-i18n="btn_login">Login</button>
+      <button class="btn lp-cta" data-action="show-signup"><span data-i18n="open_app">Open SajiloBiz</span> <i class="fa-solid fa-arrow-right"></i></button>
+      <button class="icon-btn nav-toggle lp-icon" id="navToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <section id="home" class="lp-hero">
+    <div class="lp-hero-inner">
+      <div class="lp-kicker">
+        <svg class="lp-laurel" viewBox="0 0 44 64" aria-hidden="true"><path d="M24 60c0-20 1-34 12-48" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M26 52c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-9c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-9c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-9c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-8c4-3 8-2 10 1-4 3-8 2-10-1Z" fill="currentColor"/></svg>
+        <div class="lp-kicker-text">
+          <span data-i18n="lp_kicker_small">MADE IN NEPAL</span>
+          <strong data-i18n="lp_kicker_main">Shop software for Nepali shops</strong>
+        </div>
+        <svg class="lp-laurel flip" viewBox="0 0 44 64" aria-hidden="true"><path d="M24 60c0-20 1-34 12-48" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M26 52c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-9c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-9c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-9c4-3 8-2 10 1-4 3-8 2-10-1Zm-1-8c4-3 8-2 10 1-4 3-8 2-10-1Z" fill="currentColor"/></svg>
+      </div>
+      <h1 class="lp-serif" data-i18n="lp_hero_title">Nepal's simplest shop software for sales, stock &amp; udhar</h1>
+      <p class="lp-hero-sub" data-i18n="lp_hero_sub">SajiloBiz replaces your notebooks, calculator and khata with one simple app — record sales, track stock, collect udhar and see your profit, even without internet.</p>
+      <div class="lp-hero-cta">
+        <button class="btn lp-btn-primary" data-action="show-signup"><span data-i18n="lp_cta_free">Sign up free</span> <i class="fa-solid fa-arrow-right"></i></button>
+        <button class="btn lp-btn-ghost" data-action="demo"><i class="fa-solid fa-play"></i> <span data-i18n="lp_cta_demo">Try live demo</span></button>
+      </div>
+      <p class="lp-hero-notes" data-i18n="lp_hero_notes">No credit card required · Works offline · Free onboarding</p>
+      <p class="lp-hero-proof"><span class="lp-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span data-i18n="lp_proof">Trusted by shopkeepers across Nepal</span></p>
+    </div>
+
+    <div class="lp-stage">
+      <div class="lp-mockup-wrap">
+        <div class="lp-browser lp-dash-browser">
+          <div class="lp-browser-top">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="lp-url"><i class="fa-solid fa-lock"></i> app.sajilobiz.com/dashboard</span>
+          </div>
+          <div class="lp-dash">
+            <aside class="lp-ds-side">
+              <div class="lp-ds-brand"><span class="lp-ds-logo"><img src="assets/brand/sajilobiz-icon.png" alt=""></span> <span>Sajilo<span class="lp-ds-ac">Biz</span></span></div>
+              <div class="lp-ds-group">MAIN</div>
+              <div class="lp-ds-nav">
+                <span class="on"><i class="fa-solid fa-house"></i> Dashboard</span>
+                <span><i class="fa-solid fa-warehouse"></i> Inventory</span>
+                <span><i class="fa-solid fa-boxes-stacked"></i> Products</span>
+                <span><i class="fa-solid fa-cash-register"></i> Sales</span>
+                <span><i class="fa-solid fa-cart-flatbed"></i> Purchases</span>
+              </div>
+              <div class="lp-ds-group">PEOPLE &amp; CREDIT</div>
+              <div class="lp-ds-nav">
+                <span><i class="fa-solid fa-users"></i> Customers</span>
+                <span><i class="fa-solid fa-truck-field"></i> Suppliers</span>
+                <span><i class="fa-solid fa-hand-holding-dollar"></i> Udhar (To Collect)</span>
+                <span><i class="fa-solid fa-file-invoice"></i> Supplier Bills</span>
+              </div>
+              <div class="lp-ds-group">OPERATIONS</div>
+              <div class="lp-ds-nav lp-ds-nav-fade">
+                <span><i class="fa-solid fa-user-tie"></i> Employees</span>
+                <span><i class="fa-solid fa-clipboard-user"></i> Attendance</span>
+                <span><i class="fa-solid fa-file-invoice-dollar"></i> Expenses</span>
+                <span><i class="fa-solid fa-chart-line"></i> Reports</span>
+              </div>
+              <div class="lp-ds-user"><span class="lp-ds-avatar">D</span><div><strong>Demo Owner</strong><small>Kathmandu General S...</small></div><i class="fa-solid fa-arrow-right-from-bracket"></i></div>
+            </aside>
+            <div class="lp-ds-main">
+              <div class="lp-ds-top">
+                <i class="fa-solid fa-bars lp-ds-burger"></i>
+                <strong class="lp-ds-shop">Kathmandu General Store</strong>
+                <span class="lp-ds-search"><i class="fa-solid fa-magnifying-glass"></i> Search products, customers...</span>
+                <span class="lp-ds-lang"><b class="on">EN</b><b>नेपाली</b></span>
+                <span class="lp-ds-iconbtn"><i class="fa-solid fa-moon"></i></span>
+                <span class="lp-ds-help"><i class="fa-regular fa-circle-question"></i> Help</span>
+                <span class="lp-ds-iconbtn lp-ds-bell"><i class="fa-solid fa-bell"></i><em></em></span>
+                <span class="lp-ds-me"><span class="lp-ds-avatar">D</span> Demo Owner</span>
+                <span class="lp-ds-date">22 Nov 2026</span>
+              </div>
+              <div class="lp-ds-body">
+                <h3>Namaste, Demo Owner</h3>
+                <p class="lp-ds-sub">Tap one of the big buttons below. That is all you need to start.</p>
+                <p class="lp-ds-label">What do you want to do?</p>
+                <div class="lp-ds-actions">
+                  <div class="lp-da primary">
+                    <span class="lp-da-icon"><i class="fa-solid fa-receipt"></i></span>
+                    <div><strong>Sell something</strong><small>Take money and print a bill</small></div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                  <div class="lp-da">
+                    <span class="lp-da-icon green"><i class="fa-solid fa-box-open"></i></span>
+                    <div><strong>Add a new item</strong><small>Name, prices and a photo</small></div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                  <div class="lp-da">
+                    <span class="lp-da-icon blue"><i class="fa-solid fa-truck-fast"></i></span>
+                    <div><strong>Add stock you bought</strong><small>Record new stock from a supplier</small></div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                  <div class="lp-da">
+                    <span class="lp-da-icon mint"><i class="fa-solid fa-hand-holding-dollar"></i></span>
+                    <div><strong>Collect udhar money</strong><small>See who owes you and take payment</small></div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                  <div class="lp-da">
+                    <span class="lp-da-icon amber"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                    <div><strong>Add a shop expense</strong><small>Rent, salary, electricity, transport</small></div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                  <div class="lp-da">
+                    <span class="lp-da-icon gray"><i class="fa-regular fa-circle-question"></i></span>
+                    <div><strong>How to use this app</strong><small>Four simple steps, explained slowly</small></div>
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                </div>
+                <div class="lp-ds-stats">
+                  <div class="lp-dst"><div><small>Money in today</small><strong>Rs. 2,820</strong></div><span class="lp-ic orange"><i class="fa-solid fa-coins"></i></span><i class="fa-solid fa-chevron-right"></i></div>
+                  <div class="lp-dst"><div><small>Money to collect</small><strong>Rs. 8,232</strong></div><span class="lp-ic rose"><i class="fa-solid fa-hand-holding-dollar"></i></span><i class="fa-solid fa-chevron-right"></i></div>
+                  <div class="lp-dst"><div><small>Money to pay</small><strong>Rs. 15,475</strong></div><span class="lp-ic amber"><i class="fa-solid fa-file-invoice-dollar"></i></span><i class="fa-solid fa-chevron-right"></i></div>
+                  <div class="lp-dst"><div><small>Items to restock</small><strong>4</strong></div><span class="lp-ic red"><i class="fa-solid fa-triangle-exclamation"></i></span><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="lp-ds-more"><i class="fa-solid fa-chart-simple"></i> More details and history <i class="fa-solid fa-chevron-down"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-stats">
+    <div class="lp-wrap">
+      <p class="lp-eyebrow" data-i18n="lp_stats_eyebrow">BUILT FOR SHOPS ACROSS NEPAL, FROM KIRANA TO WHOLESALE</p>
+      <div class="lp-stats-grid">
+        <div><strong>20+</strong><span data-i18n="lp_stat1">Built-in tools</span><small data-i18n="lp_stat1_sub">Inventory, sales, udhar, staff and more</small></div>
+        <div><strong>100%</strong><span data-i18n="lp_stat2">Works offline</span><small data-i18n="lp_stat2_sub">Keep billing even without internet</small></div>
+        <div><strong>2</strong><span data-i18n="lp_stat3">Languages</span><small data-i18n="lp_stat3_sub">English and नेपाली</small></div>
+        <div><strong>4+</strong><span data-i18n="lp_stat4">Business reports</span><small data-i18n="lp_stat4_sub">Daily, monthly, profit and stock</small></div>
+      </div>
+      <div class="lp-types">
+        <p data-i18n="lp_types_label">EVERY SHOP TYPE</p>
+        <div class="lp-type-row">
+          <span><i class="fa-solid fa-store"></i> <span data-i18n="cat_grocery">Grocery</span></span>
+          <span><i class="fa-solid fa-shirt"></i> <span data-i18n="cat_clothing">Clothing</span></span>
+          <span><i class="fa-solid fa-screwdriver-wrench"></i> <span data-i18n="cat_hardware">Hardware</span></span>
+          <span><i class="fa-solid fa-plug"></i> <span data-i18n="cat_electronics">Electronics</span></span>
+          <span><i class="fa-solid fa-pills"></i> <span data-i18n="cat_medical">Medical</span></span>
+          <span><i class="fa-solid fa-boxes-packing"></i> <span data-i18n="cat_wholesale">Wholesale</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="lp-features">
+    <div class="lp-wrap">
+      <div class="lp-section-head">
+        <p class="lp-eyebrow" data-i18n="lp_feat_eyebrow">EVERYTHING IN ONE APP</p>
+        <h2 class="lp-serif" data-i18n="feat_title">Everything your shop needs</h2>
+        <p data-i18n="feat_sub">Simple tools for every part of your business.</p>
+      </div>
+      <div class="feature-grid" id="featureGrid"></div>
+    </div>
+  </section>
+
+  <section id="story" class="lp-story">
+    <div class="lp-wrap">
+      <div class="lp-section-head">
+        <p class="lp-eyebrow" data-i18n="lp_story_eyebrow">THE OLD WAY</p>
+        <h2 class="lp-serif" data-i18n="lp_story_title">One day of sales, the old way</h2>
+        <p data-i18n="lp_story_sub">Five notebooks, three missed calls, and the khata still doesn't match.</p>
+        <p class="lp-story-hint"><i class="fa-solid fa-hand-pointer"></i> <span data-i18n="lp_story_hint">Tap any piece to see it in SajiloBiz</span></p>
+      </div>
+      <div class="lp-collage">
+        <svg class="lp-wires" viewBox="0 0 1200 620" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M250 150 C 340 70, 430 64, 520 120 S 700 240, 800 190" fill="none" stroke="#C9D0DB" stroke-width="1.4" stroke-dasharray="2 7" stroke-linecap="round"/>
+          <path d="M180 430 C 300 380, 380 420, 470 470 S 660 540, 760 500" fill="none" stroke="#C9D0DB" stroke-width="1.4" stroke-dasharray="2 7" stroke-linecap="round"/>
+        </svg>
+
+        <div class="lp-note lp-chat" data-action="demo" role="button" tabindex="0">
+          <div class="lp-note-head"><span class="lp-avatar">S</span> <strong>Sunita</strong> <small>Viber</small> <i class="fa-brands fa-viber"></i></div>
+          <p class="lp-bubble">Sir, 2 kg rice and 1 litre oil — udhar ma, please?</p>
+          <p class="lp-bubble me">ok, notes ma lekhdiye</p>
+          <span class="lp-time">9:42 PM</span>
+        </div>
+
+        <div class="lp-note lp-bill" data-action="demo" role="button" tabindex="0">
+          <div class="lp-bill-head"><span data-i18n="lp_bill">SALE</span><small>2083/08/06</small></div>
+          <p><span>Rice 2 kg</span><span>Rs. 260</span></p>
+          <p><span>Oil 1 L</span><span>Rs. 320</span></p>
+          <p><span>Soap</span><span>Rs. 60</span></p>
+          <div class="lp-bill-total"><span data-i18n="total">Total</span><strong>Rs. 640</strong></div>
+          <small class="lp-hand">cash ma tiryo? ✍</small>
+        </div>
+
+        <div class="lp-note lp-khata" data-action="demo" role="button" tabindex="0">
+          <div class="lp-xls-head"><span class="lp-xls-logo">X</span> Udhar_khata_2083.xlsx</div>
+          <div class="lp-xls-formula">fx =B2-C2</div>
+          <table>
+            <tr><th data-i18n="name">Name</th><th data-i18n="amount">Amount</th><th data-i18n="status">Status</th></tr>
+            <tr><td>Sunita</td><td>1,250</td><td>3 weeks</td></tr>
+            <tr><td>Bikash</td><td>640</td><td>today</td></tr>
+            <tr><td>Gita</td><td class="lp-ref">#REF!</td><td class="lp-ref">#REF!</td></tr>
+          </table>
+          <span class="lp-see">See it in SajiloBiz <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="lp-note lp-terminal" data-action="demo" role="button" tabindex="0">
+          <div class="lp-term-head"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+          <pre>FRI 08:58 IN 1043
+FRI 09:03 IN 1066
+FRI --:-- -- ----
+attendance_export.csv
+<span class="lp-bad">1077 Sunita · ABSENT</span></pre>
+          <span class="lp-see">See it in SajiloBiz <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+
+        <div class="lp-note lp-inbox" data-action="demo" role="button" tabindex="0">
+          <i class="fa-solid fa-inbox"></i> Inbox · 3 missed calls, 12 messages
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="lp-how">
+    <div class="lp-wrap">
+      <div class="lp-section-head">
+        <p class="lp-eyebrow" data-i18n="lp_how_eyebrow">START IN MINUTES</p>
+        <h2 class="lp-serif" data-i18n="how_title">How It Works</h2>
+      </div>
+      <div class="lp-steps">
+        <div class="lp-step"><span class="lp-step-num">01</span><h3 data-i18n="step1_t">Create Your Account</h3><p data-i18n="lp_step1">Sign up with your mobile number — no card, no paperwork.</p></div>
+        <div class="lp-step"><span class="lp-step-num">02</span><h3 data-i18n="step2_t">Add Your Shop Details</h3><p data-i18n="lp_step2">Set your shop name, category and the products you sell.</p></div>
+        <div class="lp-step"><span class="lp-step-num">03</span><h3 data-i18n="step3_t">Start Managing Your Shop</h3><p data-i18n="lp_step3">Bill sales, track udhar and see your profit every day.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shops" class="lp-team">
+    <div class="lp-wrap">
+      <div class="lp-team-head">
+        <p class="lp-eyebrow" data-i18n="lp_team_eyebrow">REAL SOFTWARE, MADE HERE</p>
+        <h2 class="lp-serif" data-i18n="lp_team_title">Made in Kathmandu, for every Nepali shop</h2>
+        <p data-i18n="lp_team_body">SajiloBiz isn't a foreign product with a local reseller. It's built, supported and updated by a team that understands udhar, Dashain stock and load-shedding — so your shop's records never depend on perfect internet.</p>
+        <a class="lp-btn-ghost" href="#contact"><span data-i18n="lp_team_cta">Meet the team</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="lp-wordmark" aria-hidden="true"><span>SajiloBiz</span></div>
+    <div class="lp-wrap">
+      <div class="lp-gallery">
+        <figure><img src="assets/products/rice.webp" alt="Grocery shop products"><figcaption data-i18n="cat_grocery">Grocery</figcaption></figure>
+        <figure><img src="assets/products/cement.webp" alt="Hardware shop products"><figcaption data-i18n="cat_hardware">Hardware</figcaption></figure>
+        <figure><img src="assets/products/led-bulb.webp" alt="Electronics shop products"><figcaption data-i18n="cat_electronics">Electronics</figcaption></figure>
+        <figure><img src="assets/products/daura-suruwal.webp" alt="Clothing shop products"><figcaption data-i18n="cat_clothing">Clothing</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="lp-contact">
+    <div class="lp-wrap">
+      <div class="lp-contact-card">
+        <div class="lp-contact-info">
+          <div class="lp-contact-brand"><div class="logo"><img src="assets/brand/sajilobiz-icon.png" alt="SajiloBiz logo"></div> <span>Sajilo<span class="brand-accent">Biz</span></span></div>
+          <h2 class="lp-serif" data-i18n="contact_title">Contact Us</h2>
+          <p data-i18n="lp_contact_sub">Questions about your shop? We reply within one business day.</p>
+          <p><i class="fa-solid fa-envelope"></i> Yousufsheikh236@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i> +977 9714072977</p>
+          <p><i class="fa-solid fa-location-dot"></i> Chabahil, Kathmandu, Nepal</p>
+          <div class="social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <form id="contactForm" class="lp-form" novalidate>
+          <h3 data-i18n="lp_form_title">Send us a message</h3>
+          <label><span data-i18n="f_name">Your Name</span><input name="name" required></label>
+          <label><span data-i18n="f_email">Email</span><input type="email" name="email" required></label>
+          <label><span data-i18n="f_message">Message</span><textarea name="message" rows="4" required></textarea></label>
+          <button class="btn lp-btn-primary lp-btn-block" type="submit"><span data-i18n="btn_send">Send Message</span> <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="form-msg" id="contactMsg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="lp-footer">
+    <div class="lp-wrap">
+      <div class="lp-footer-top">
+        <div>
+          <h4 data-i18n="lp_footer_ai">Ask AI about SajiloBiz</h4>
+          <div class="lp-ai-row">
+            <a href="https://chatgpt.com/?q=What%20is%20SajiloBiz%3F" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i><span>ChatGPT</span></a>
+            <a href="https://claude.ai/new?q=What%20is%20SajiloBiz%3F" target="_blank" rel="noopener"><i class="fa-solid fa-asterisk"></i><span>Claude</span></a>
+            <a href="https://www.perplexity.ai/search?q=What%20is%20SajiloBiz%3F" target="_blank" rel="noopener"><i class="fa-solid fa-magnifying-glass"></i><span>Perplexity</span></a>
+            <a href="https://gemini.google.com/app" target="_blank" rel="noopener"><i class="fa-solid fa-star"></i><span>Gemini</span></a>
+            <a href="https://grok.com/?q=What%20is%20SajiloBiz%3F" target="_blank" rel="noopener"><i class="fa-solid fa-bolt"></i><span>Grok</span></a>
+          </div>
+        </div>
+        <div class="lp-footer-dl">
+          <h4 data-i18n="lp_footer_dl">Download SajiloBiz</h4>
+          <div class="lp-dl-row">
+            <button data-install-app title="Android"><i class="fa-brands fa-android"></i><span>Android</span></button>
+            <button data-install-app title="iPhone"><i class="fa-brands fa-apple"></i><span>iOS</span></button>
+            <button data-install-app title="Desktop"><i class="fa-solid fa-desktop"></i><span>Desktop</span></button>
+            <button data-install-app title="Chrome"><i class="fa-brands fa-chrome"></i><span>Chrome</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="lp-footer-mid">
+        <p><span data-i18n="lp_rights">© 2026 SajiloBiz. All rights reserved.</span> <span class="lp-heart" data-i18n="lp_built">Built with ♥ for Nepal.</span></p>
+        <div class="lp-footer-links">
+          <a href="#" data-action="legal" data-i18n="lp_terms">Terms</a>
+          <a href="#" data-action="legal" data-i18n="lp_privacy">Privacy</a>
+          <a href="#" data-action="legal" data-i18n="lp_cookies">Cookie settings</a>
+          <a href="mailto:Yousufsheikh236@gmail.com" data-i18n="lp_support">Support</a>
+        </div>
+      </div>
+    </div>
+    <div class="lp-footer-word" aria-hidden="true">SajiloBiz</div>
+    <p class="lp-footer-tag">Shop Local. Shop Everything.</p>
+  </footer>
+</div>
+
+
+<!-- ============ LOGIN ============ -->
+<div id="login" class="page auth-page">
+  <div class="auth-shell">
+    <main class="auth-main">
+      <div class="auth-main-in">
+        <div class="auth-brand">
+          <a class="auth-brand-link" href="#home" data-action="go-landing" aria-label="SajiloBiz home">
+            <span class="auth-logo"><img src="assets/brand/sajilobiz-icon.png" alt="SajiloBiz logo"></span>
+            <span class="auth-word">Sajilo<span>Biz</span></span>
+          </a>
+          <div class="auth-lang" data-lang-switch>
+            <button data-lang="en" class="lang-btn">EN</button>
+            <button data-lang="ne" class="lang-btn">ने</button>
+          </div>
+        </div>
+
+        <div class="auth-form-block">
+          <h1 class="auth-title" data-i18n="login_title">Sign in</h1>
+          <p class="auth-sub" data-i18n="auth_sub_login">One sign-in for owners, staff and your shop.</p>
+
+          <form id="loginForm" class="auth-form" novalidate>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_email_mobile">Email or Mobile Number</span></span>
+              <span class="auth-input"><i class="fa-regular fa-user"></i><input name="id" required autocomplete="username" placeholder="you@shop.com"></span>
+            </label>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_password">Password</span><a href="#" data-action="forgot" data-i18n="btn_forgot">Forgot password?</a></span>
+              <span class="auth-input"><i class="fa-solid fa-lock"></i><input type="password" name="password" required autocomplete="current-password" placeholder="••••••••"><button type="button" class="pw-toggle" data-pw-toggle aria-label="Show password"><i class="fa-regular fa-eye"></i><i class="fa-regular fa-eye-slash"></i></button></span>
+            </label>
+            <label class="auth-check"><input type="checkbox" name="remember" checked><span data-i18n="auth_stay">Stay signed in for 30 days</span></label>
+            <p class="form-msg error" id="loginMsg"></p>
+            <button class="auth-cta" type="submit"><span data-i18n="btn_login_submit">Sign in</span><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+
+          <div class="auth-divider"><span data-i18n="auth_new">New to SajiloBiz?</span></div>
+          <button class="auth-alt" type="button" data-action="show-signup" data-i18n="btn_create_new">Create New Account</button>
+
+          <p class="auth-join"><span data-i18n="auth_join">Joining your shop? Use the mobile number your shop added.</span> <a href="#" data-action="demo" data-i18n="auth_demo_link">Try the demo</a></p>
+          <p class="auth-demo" data-i18n="auth_demo_note">Demo account: demo@smartpasal.com · demo123</p>
+        </div>
+
+        <footer class="auth-foot">
+          <a href="#" data-action="legal" data-i18n="lp_privacy">Privacy</a>
+          <a href="#" data-action="legal" data-i18n="lp_terms">Terms</a>
+          <a href="mailto:Yousufsheikh236@gmail.com" data-i18n="help_btn">Help</a>
+        </footer>
+      </div>
+    </main>
+
+    <aside class="auth-visual" aria-hidden="true">
+      <div class="auth-scene"></div>
+      <div class="auth-visual-tag"><i class="fa-solid fa-store"></i><span data-i18n="auth_scene">Made for the shops of Nepal — kirana, hardware, cloth and more.</span></div>
+
+      <div class="auth-dash">
+        <div class="ad-top">
+          <span class="ad-brand"><span class="ad-mark"><img src="assets/brand/sajilobiz-icon.png" alt=""></span> SajiloBiz</span>
+          <span class="ad-chip"><i class="fa-regular fa-calendar"></i> Mangsir 6, 2083</span>
+        </div>
+        <div class="ad-head"><strong>Aajako hisab</strong><span class="ad-live"><i class="fa-solid fa-circle"></i> Live</span></div>
+        <div class="ad-kpis">
+          <div><small>Today's sales</small><strong>Rs. 15,500</strong><em class="up"><i class="fa-solid fa-arrow-trend-up"></i> 12%</em></div>
+          <div><small>Udhar to collect</small><strong>Rs. 35,000</strong><em>14 customers</em></div>
+          <div><small>Low stock</small><strong>3 items</strong><em class="warn">Restock soon</em></div>
+        </div>
+        <div class="ad-chart" aria-hidden="true">
+          <span style="height:34%"></span><span style="height:52%"></span><span style="height:44%"></span><span style="height:66%"></span><span style="height:58%"></span><span style="height:84%"></span><span style="height:72%"></span>
+        </div>
+        <div class="ad-rows">
+          <div class="ad-row"><img src="assets/products/rice.webp" alt=""><span>Basmati Rice 25kg</span><strong>Rs. 2,150</strong><em>23 left</em></div>
+          <div class="ad-row"><img src="assets/products/sunflower-oil.webp" alt=""><span>Sunflower Oil 1L</span><strong>Rs. 320</strong><em class="low">8 left</em></div>
+        </div>
+      </div>
+
+      <div class="auth-phone">
+        <div class="ap-shell">
+          <div class="ap-screen">
+            <div class="ap-status"><span>9:41</span><span><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></span></div>
+            <div class="ap-shop"><span class="ap-logo"><img src="assets/brand/sajilobiz-icon.png" alt=""></span><div><strong>Kathmandu Store</strong><small>Bill #1042 · Cash</small></div></div>
+            <div class="ap-total"><small>Total paid</small><strong>Rs. 640</strong><span class="ap-paid"><i class="fa-solid fa-check"></i> Paid</span></div>
+            <ul class="ap-lines"><li>Rice 2 kg <span>260</span></li><li>Sunflower oil 1 L <span>320</span></li><li>Bathing soap <span>60</span></li></ul>
+            <div class="ap-qr" aria-hidden="true"></div>
+            <div class="ap-cta">New sale <i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ============ SIGNUP ============ -->
+<div id="signup" class="page auth-page">
+  <div class="auth-shell">
+    <main class="auth-main">
+      <div class="auth-main-in">
+        <div class="auth-brand">
+          <a class="auth-brand-link" href="#home" data-action="go-landing" aria-label="SajiloBiz home">
+            <span class="auth-logo"><img src="assets/brand/sajilobiz-icon.png" alt="SajiloBiz logo"></span>
+            <span class="auth-word">Sajilo<span>Biz</span></span>
+          </a>
+          <div class="auth-lang" data-lang-switch>
+            <button data-lang="en" class="lang-btn">EN</button>
+            <button data-lang="ne" class="lang-btn">ने</button>
+          </div>
+        </div>
+
+        <div class="auth-form-block">
+          <h1 class="auth-title" data-i18n="signup_title">Create your shop account</h1>
+          <p class="auth-sub" data-i18n="auth_sub_signup">Set up your shop in a couple of minutes. No card needed.</p>
+
+          <form id="signupForm" class="auth-form auth-grid" novalidate>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_fullname">Full Name</span></span>
+              <span class="auth-input"><i class="fa-regular fa-user"></i><input name="fullName" required autocomplete="name" placeholder="Ram Bahadur"></span>
+            </label>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_shopname">Shop Name</span></span>
+              <span class="auth-input"><i class="fa-solid fa-store"></i><input name="shopName" required placeholder="Kathmandu Store"></span>
+            </label>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_email">Email</span></span>
+              <span class="auth-input"><i class="fa-regular fa-envelope"></i><input type="email" name="email" required autocomplete="email" placeholder="you@shop.com"></span>
+            </label>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_mobile">Mobile Number</span></span>
+              <span class="auth-input"><i class="fa-solid fa-phone"></i><input name="mobile" required autocomplete="tel" placeholder="98XXXXXXXX"></span>
+            </label>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_password">Password</span></span>
+              <span class="auth-input"><i class="fa-solid fa-lock"></i><input type="password" name="password" required autocomplete="new-password" placeholder="••••••••"><button type="button" class="pw-toggle" data-pw-toggle aria-label="Show password"><i class="fa-regular fa-eye"></i><i class="fa-regular fa-eye-slash"></i></button></span>
+            </label>
+            <label class="auth-field">
+              <span class="auth-label"><span data-i18n="f_confirm">Confirm Password</span></span>
+              <span class="auth-input"><i class="fa-solid fa-lock"></i><input type="password" name="confirm" required autocomplete="new-password" placeholder="••••••••"><button type="button" class="pw-toggle" data-pw-toggle aria-label="Show password"><i class="fa-regular fa-eye"></i><i class="fa-regular fa-eye-slash"></i></button></span>
+            </label>
+            <label class="auth-field auth-wide">
+              <span class="auth-label"><span data-i18n="f_category">Shop Category</span></span>
+              <span class="auth-input"><i class="fa-solid fa-tag"></i>
+                <select name="category" required>
+                  <option value="Grocery" data-i18n="cat_grocery">Grocery</option>
+                  <option value="Clothing" data-i18n="cat_clothing">Clothing</option>
+                  <option value="Hardware" data-i18n="cat_hardware">Hardware</option>
+                  <option value="Electronics" data-i18n="cat_electronics">Electronics</option>
+                  <option value="Medical" data-i18n="cat_medical">Medical</option>
+                  <option value="Wholesale" data-i18n="cat_wholesale">Wholesale</option>
+                  <option value="Other" data-i18n="cat_other">Other</option>
+                </select>
+                <i class="fa-solid fa-chevron-down auth-chev"></i>
+              </span>
+            </label>
+            <label class="auth-check auth-wide"><input type="checkbox" name="terms" required><span data-i18n="f_terms">I agree to the Terms and Conditions</span></label>
+            <p class="form-msg error auth-wide" id="signupMsg"></p>
+            <button class="auth-cta auth-wide" type="submit"><span data-i18n="btn_create_account">Create Account</span><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+          <p class="notice" data-i18n="signup_review_note">New shop accounts are reviewed by SajiloBiz before activation.</p>
+
+          <div class="auth-divider"><span data-i18n="auth_have">Already have an account?</span></div>
+          <button class="auth-alt" type="button" data-action="show-login" data-i18n="btn_login">Sign in</button>
+        </div>
+
+        <footer class="auth-foot">
+          <a href="#" data-action="legal" data-i18n="lp_privacy">Privacy</a>
+          <a href="#" data-action="legal" data-i18n="lp_terms">Terms</a>
+          <a href="mailto:Yousufsheikh236@gmail.com" data-i18n="help_btn">Help</a>
+        </footer>
+      </div>
+    </main>
+
+    <aside class="auth-visual" aria-hidden="true">
+      <div class="auth-scene"></div>
+      <div class="auth-visual-tag"><i class="fa-solid fa-store"></i><span data-i18n="auth_scene">Made for the shops of Nepal — kirana, hardware, cloth and more.</span></div>
+
+      <div class="auth-dash">
+        <div class="ad-top">
+          <span class="ad-brand"><span class="ad-mark"><img src="assets/brand/sajilobiz-icon.png" alt=""></span> SajiloBiz</span>
+          <span class="ad-chip"><i class="fa-regular fa-calendar"></i> Mangsir 6, 2083</span>
+        </div>
+        <div class="ad-head"><strong>Aajako hisab</strong><span class="ad-live"><i class="fa-solid fa-circle"></i> Live</span></div>
+        <div class="ad-kpis">
+          <div><small>Today's sales</small><strong>Rs. 15,500</strong><em class="up"><i class="fa-solid fa-arrow-trend-up"></i> 12%</em></div>
+          <div><small>Udhar to collect</small><strong>Rs. 35,000</strong><em>14 customers</em></div>
+          <div><small>Low stock</small><strong>3 items</strong><em class="warn">Restock soon</em></div>
+        </div>
+        <div class="ad-chart" aria-hidden="true">
+          <span style="height:34%"></span><span style="height:52%"></span><span style="height:44%"></span><span style="height:66%"></span><span style="height:58%"></span><span style="height:84%"></span><span style="height:72%"></span>
+        </div>
+        <div class="ad-rows">
+          <div class="ad-row"><img src="assets/products/rice.webp" alt=""><span>Basmati Rice 25kg</span><strong>Rs. 2,150</strong><em>23 left</em></div>
+          <div class="ad-row"><img src="assets/products/sunflower-oil.webp" alt=""><span>Sunflower Oil 1L</span><strong>Rs. 320</strong><em class="low">8 left</em></div>
+        </div>
+      </div>
+
+      <div class="auth-phone">
+        <div class="ap-shell">
+          <div class="ap-screen">
+            <div class="ap-status"><span>9:41</span><span><i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i></span></div>
+            <div class="ap-shop"><span class="ap-logo"><img src="assets/brand/sajilobiz-icon.png" alt=""></span><div><strong>Kathmandu Store</strong><small>Bill #1042 · Cash</small></div></div>
+            <div class="ap-total"><small>Total paid</small><strong>Rs. 640</strong><span class="ap-paid"><i class="fa-solid fa-check"></i> Paid</span></div>
+            <ul class="ap-lines"><li>Rice 2 kg <span>260</span></li><li>Sunflower oil 1 L <span>320</span></li><li>Bathing soap <span>60</span></li></ul>
+            <div class="ap-qr" aria-hidden="true"></div>
+            <div class="ap-cta">New sale <i class="fa-solid fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ============ WORKSPACE (DASHBOARD APP) ============ -->
+<div id="app" class="page app-page">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <div class="logo"><img src="assets/brand/sajilobiz-icon.png" alt="SajiloBiz logo"></div>
+      <span class="brand-name" data-i18n="app_brand">SajiloBiz</span>
+    </div>
+    <nav class="side-nav" id="sideNav"></nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-user">
+        <div class="avatar" id="sideAvatar">D</div>
+        <div class="su-info">
+          <strong id="sideUserName">Demo</strong>
+          <small id="sideUserRole">Kathmandu General Store</small>
+        </div>
+        <button class="icon-btn side-logout" data-nav="logout" aria-label="Logout" title="Logout"><i class="fa-solid fa-right-from-bracket"></i></button>
+      </div>
+    </div>
+  </aside>
+  <div class="sidebar-overlay" id="overlay"></div>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="sidebarToggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="shop-name" id="shopName">Kathmandu General Store</div>
+      <span id="syncState" class="secure-sync" role="status" aria-live="polite"></span>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="globalSearch" placeholder="Search products, customers..." data-i18n-ph="search_ph">
+      </div>
+      <div class="top-right">
+        <div class="lang-switch small" data-lang-switch>
+          <button data-lang="en" class="lang-btn">EN</button>
+          <button data-lang="ne" class="lang-btn">नेपाली</button>
+        </div>
+        <button class="icon-btn theme-btn" data-theme-toggle aria-label="Switch light / dark theme" title="Switch light / dark theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
+        <button class="icon-btn help-btn" id="helpBtn" data-help aria-label="How to use"><i class="fa-regular fa-circle-question"></i><span data-i18n="help_btn">Help</span></button>
+        <div class="notif-wrap">
+          <button class="icon-btn" id="notifBtn" aria-label="Notifications" aria-haspopup="dialog" aria-expanded="false"><i class="fa-solid fa-bell"></i><span class="dot" id="notifDot"></span></button>
+          <div class="notif-panel" id="notifPanel" role="dialog" aria-label="Notifications" hidden>
+            <div class="notif-head">
+              <h3 data-i18n="notifications">Notifications</h3>
+              <div class="notif-head-right">
+                <span class="notif-count" id="notifCount"></span>
+                <button class="icon-btn notif-gear" id="notifSettings" aria-label="Notification settings" title="Notification settings"><i class="fa-solid fa-gear"></i></button>
+              </div>
+            </div>
+            <div class="notif-list" id="notifList"></div>
+            <button class="notif-foot" id="notifViewAll"><span data-i18n="view_all_notifications">View all notifications</span><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+        <div class="user-chip"><i class="fa-solid fa-circle-user"></i> <span id="userName">Demo</span></div>
+        <span class="today" id="todayStr"></span>
+      </div>
+    </header>
+    <main class="content" id="content"></main>
+  </div>
+  <nav class="mobile-quickbar" aria-label="Quick actions">
+    <button data-nav="sales"><i class="fa-solid fa-cash-register"></i><span data-i18n="qa_sell_short">Sell</span></button>
+    <button data-nav="products" data-add-product><i class="fa-solid fa-box-open"></i><span data-i18n="qa_add_short">Add item</span></button>
+    <button data-nav="udhar"><i class="fa-solid fa-hand-holding-dollar"></i><span data-i18n="qa_collect_short">Udhar</span></button>
+    <button data-help><i class="fa-regular fa-circle-question"></i><span data-i18n="qa_help_short">Help</span></button>
+  </nav>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="modalTitle"></h3>
+      <button class="icon-btn" id="modalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toasts" class="toasts"></div>
+
+<!-- Print area -->
+<div id="printArea" class="print-area"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="assets/vendor/qrcode.js"></script>
+<script src="js/01-i18n.js?v=20261207b"></script>
+<script src="js/02-core.js?v=20261207b"></script>
+<script src="js/03-demo-data.js?v=20261207b"></script>
+<script src="js/04-data.js?v=20261207b"></script>
+<script src="js/05b-industry.js?v=20261207b"></script>
+<script src="js/05-auth.js?v=20261207b"></script>
+<script src="js/06-nav.js?v=20261207b"></script>
+<script src="js/07-ui.js?v=20261207b"></script>
+<script src="js/08-landing.js?v=20261207b"></script>
+<script src="js/09a-shop.js?v=20261207b"></script>
+<script src="js/09b-sales.js?v=20261207b"></script>
+<script src="js/09c-people.js?v=20261207b"></script>
+<script src="js/09d-staff.js?v=20261207b"></script>
+<script src="js/09e-reports.js?v=20261207b"></script>
+<script src="js/09f-setup.js?v=20261207b"></script>
+<script src="js/09g-inventory.js?v=20261207b"></script>
+<script src="js/09h-voice.js?v=20261207b"></script>
+<script src="js/10-export.js?v=20261207b"></script>
+<script src="js/11-boot.js?v=20261207b"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# robots.txt for SmartPasal
+User-agent: *
+Allow: /
+Disallow: /dist/
+Disallow: /apk-share/
+
+# Googlebot explicit
+User-agent: Googlebot
+Allow: /
+Disallow: /dist/
+Disallow: /apk-share/
+
+# Block crawling of data files (client-side only, not useful for search)
+Disallow: /.claude/
+Disallow: /*.apk
+Disallow: /*.webp$
+
+Sitemap: https://smartpasal.com.np/sitemap.xml
